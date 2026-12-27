@@ -2,32 +2,28 @@
 
 **Build it true.**
 
-A plumb line is a weight on a string. It shows you what is straight. It does not guess.
+I'm Kyle Knight. I design and build business systems for leadership teams and their advisors, from Roanoke, Virginia.
 
-That is how I build. I make business tools with AI, and I also build the checks that test them. So when I say a tool works, you can see the proof.
+I spent 16 years inside real businesses before I started Plumbline. One problem kept turning up. The business grows, the work gets more complicated, and somebody ends up being the only person who knows how it all fits together.
 
-Plumbline Studio LLC is a build partner for EOS Integrators. You run the plan. I build what it needs. Founded by Kyle Knight in Roanoke, Virginia, in 2026.
+So I start by asking. Two people who've worked together for ten years will both tell me a job is "ready". One means the estimate is ready to send. The other is about to put a crew on the schedule.
 
-I'm Kyle Knight. I build systems that help a business grow past what its owner can carry alone. Visionaries and EOS Implementers introduce me to Integrators. I build what the plan needs, test it and hand it back.
+Then I design the system, decide what goes in it and what stays out, and direct the build. AI writes the code. I make the technical decisions, and I set the checks that tell me whether we solved the problem we started with.
 
-## Live now
+A plumb line is a weight on a string. It shows you what's straight, and it doesn't guess. I want my checks to work the same way.
 
-- **[The Orchestrator](https://orchestrator.plumblinestudio.dev/?eos=on)**: free. Say what is stuck, and get a map of how the work runs today and up to three next moves. It keeps track of what the AI says it did, and the proof for each claim.
+When it's finished, your team runs it without me. [That's the point](https://plumblinestudio.dev/resources/the-business-of-becoming-unnecessary/).
 
-## Things you can look at
+## Three things you can look at
 
-- **[Plumb-bob](https://github.com/Plumbline-Studio/Plumb-bob)**: checks every code change three ways before it goes in. Does it work? Does it match the plan? Should it be built this way? It can stop a bad change.
-- **[plumb-bob-console](https://github.com/Plumbline-Studio/plumb-bob-console)**: a dashboard for Plumb-bob's reports.
-- **[The Build Atlas](https://github.com/Plumbline-Studio/plumbline-build-atlas)**: helps you pick the tools for a new build. It scores each choice and shows you why.
-- **[tool-maker-app](https://github.com/Plumbline-Studio/tool-maker-app)**: records talks with experts and turns them into build plans. [Live](https://app.toolwright.dev)
-- **[OWT-community](https://github.com/Plumbline-Studio/OWT-community)**: an app for makers, built so it doesn't steal your attention. [Live](https://oldworldtrade.shop)
-- **[Amoeba](https://github.com/Plumbline-Studio/Amoeba)**: a 3D particle world I built for fun. [Try it](https://plumbline-studio.github.io/Amoeba/)
-- **[true-vertical](https://github.com/Plumbline-Studio/true-vertical)**: a way to turn a psych evaluation into a personal guide. Free to share.
+- **[Plumb-bob](https://github.com/Plumbline-Studio/Plumb-bob)** checks a code change three ways. Does it work? Does it match the documented process? Should it exist this way? It stays out of client projects until its results hold up.
+- **[The Build Atlas](https://github.com/Plumbline-Studio/plumbline-build-atlas)** is how I weigh the tools for a new build. It scores each option against the situation and argues back. [Open it](https://atlas.plumblinestudio.dev).
+- **[Amoeba](https://github.com/Plumbline-Studio/Amoeba)** is a 3D particle world. I made it for fun. [Try it](https://plumbline-studio.github.io/Amoeba/).
+
+Client work isn't here. The [case studies](https://plumblinestudio.dev/case-studies/) show what was stuck, what I built and what changed.
 
 ## Say hi
 
-Site: [plumblinestudio.dev](https://plumblinestudio.dev) · About: [plumblinestudio.dev/about](https://plumblinestudio.dev/about/) · Email: kyle@plumblinestudio.dev · LinkedIn: [linkedin.com/in/kyleknight-systems](https://linkedin.com/in/kyleknight-systems)
+[plumblinestudio.dev](https://plumblinestudio.dev) · [About me](https://plumblinestudio.dev/about/) · [LinkedIn](https://www.linkedin.com/in/kyleknight-systems/) · kyle@plumblinestudio.dev
 
-Toolwright, the product for builders: [toolwright.dev](https://toolwright.dev)
-
-EOS and its role names, like Integrator, Visionary and EOS Implementer, belong to EOS Worldwide. Plumbline Studio is not part of EOS Worldwide.
+Not sure what's stuck? [The Orchestrator](https://orchestrator.plumblinestudio.dev/) is free. It asks a few questions, maps how the work runs today and names up to three next moves.
